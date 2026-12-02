@@ -9,8 +9,8 @@ Link das Salas: <a href="https://meet.google.com/cbk-trzb-svk" target="_blank">S
 | Segurança da Informação | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLScCcfVAqZUl1PR2xzs5snNcCw3AWbhK1RpbFNrpM9vXdDyDhQ/viewform?usp=preview) | [Link 2](https://docs.google.com/forms/d/e/1FAIpQLScCcfVAqZUl1PR2xzs5snNcCw3AWbhK1RpbFNrpM9vXdDyDhQ/viewform?usp=preview) |
 | Gestão de Startup II | [Link 1](https://forms.gle/abAdECbomzNaaFWS7) | [Link 2](https://forms.gle/H2M8bWPoAwVXRYnu7) |
 | Orientação à Objeto | [Link 1](https://forms.gle/uSeZGtqeg6fGpNLf8) | [Link 2](https://forms.gle/n7sKnWGkNM3LLKuTA) |
-| Sistemas Embarcados | Link 1 | Link 2 |
-| Rede de Computadores | Link 1 | Link 2 |
+| Sistemas Embarcados | [Link 1](https://forms.gle/26MvLWtkBhE4d4Eg8) | [Link 2](https://forms.gle/t3CRPB9oy5Ux7PpN8) |
+| Rede de Computadores | [Link 1](https://forms.gle/MKGBqpUAtAPmTaUn6) | [Link 2](https://forms.gle/LZNPryys8vKJdNm59) |
 
 <a href="https://www.linkedin.com/company/github-brazil/posts?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bgx0HwK3EQGeTWfEMuqP5Uw%3D%3D">Certificação do Github Foundations</a>
 
